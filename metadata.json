@@ -1,0 +1,6 @@
+{
+  "name": "FindIt",
+  "description": "FindIt – Campus Lost & Found Platform. Lost something? Find it here.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
